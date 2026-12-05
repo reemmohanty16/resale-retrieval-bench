@@ -4,7 +4,19 @@ How much accuracy do off-the-shelf vision-language embeddings lose when the quer
 
 This repository benchmarks **zero-shot** image embeddings (no fine-tuning) on the DeepFashion **Consumer-to-Shop Clothes Retrieval** benchmark and measures the *photo gap*: retrieval accuracy for consumer photos versus catalog photos of the **same items**.
 
-Code for the paper *The Photo Gap: How Much Retrieval Accuracy Consumer Photos Cost Zero-Shot Fashion Encoders* (R. Mohanty, 2026; preprint forthcoming).
+Code for the paper *The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders* (R. Mohanty, 2026), arXiv:2611.41388 [cs.CV, cs.IR]: https://arxiv.org/abs/2611.41388
+
+If you use this benchmark, please cite:
+
+```bibtex
+@article{mohanty2026photogap,
+  title   = {The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders},
+  author  = {Mohanty, Reem},
+  journal = {arXiv preprint arXiv:2611.41388},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2611.41388}
+}
+```
 
 ## Results (Nov 2026 run, one T4)
 
